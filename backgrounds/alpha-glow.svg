@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1200" viewBox="0 0 1920 1200">
+<defs>
+<radialGradient id="lamp" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffd27a" stop-opacity="0.42"/><stop offset="0.35" stop-color="#d99a4e" stop-opacity="0.22"/><stop offset="1" stop-color="#d99a4e" stop-opacity="0"/></radialGradient>
+<radialGradient id="sea" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#3fa7a8" stop-opacity="0.55"/><stop offset="0.5" stop-color="#2a7480" stop-opacity="0.28"/><stop offset="1" stop-color="#2a7480" stop-opacity="0"/></radialGradient>
+<radialGradient id="dusk" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#c86a5a" stop-opacity="0.4"/><stop offset="1" stop-color="#7a4a68" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1920" height="1200" fill="#0d191c"/>
+<ellipse cx="1560" cy="140" rx="900" ry="640" fill="url(#sea)"/>
+<ellipse cx="90" cy="1010" rx="760" ry="620" fill="url(#lamp)"/>
+<ellipse cx="1830" cy="1130" rx="640" ry="520" fill="url(#dusk)"/>
+<ellipse cx="560" cy="-60" rx="620" ry="360" fill="url(#sea)" opacity="0.6"/>
+</svg>

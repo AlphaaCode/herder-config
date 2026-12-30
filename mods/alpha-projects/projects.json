@@ -1,0 +1,11 @@
+{
+  "groups": [
+    { "name": "Now", "open": true, "projects": [
+      { "name": "My project", "folder": "C:\\code\\my-project" }
+    ] },
+    { "name": "Later", "open": true, "projects": [
+      { "name": "Another project", "folder": "C:\\code\\another-project" }
+    ] }
+  ],
+  "start": ["claude", "--settings", "{home}/alpha-claude/settings.json", "--plugin-dir", "{home}/alpha-claude/mod", "--remote-control", "{name}"]
+}

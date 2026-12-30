@@ -1,0 +1,6 @@
+# Built on each PC by install.ps1
+helper-src/target/
+mods/*/bin/
+# Written by herdr-app check
+gpui-kit.d.ts
+jsconfig.json

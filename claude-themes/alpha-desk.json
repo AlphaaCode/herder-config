@@ -1,0 +1,33 @@
+{
+  "name": "Alpha desk",
+  "base": "dark-ansi",
+  "overrides": {
+    "claude": "#ffd27a",
+    "claudeShimmer": "#ffe9bd",
+    "text": "#e9efea",
+    "inverseText": "#0c1618",
+    "inactive": "#a6bab5",
+    "subtle": "#5f7672",
+    "suggestion": "#7fc4d6",
+    "permission": "#8fb8e8",
+    "remember": "#d9a6d3",
+    "success": "#8fd6a3",
+    "error": "#ff8a73",
+    "warning": "#ffb86b",
+    "merged": "#d9a6d3",
+    "promptBorder": "#6f8a85",
+    "planMode": "#7fc4d6",
+    "autoAccept": "#d9a6d3",
+    "bashBorder": "#ff9ecb",
+    "diffAdded": "#1d3b2a",
+    "diffRemoved": "#472420",
+    "diffAddedDimmed": "#182c22",
+    "diffRemovedDimmed": "#33201d",
+    "diffAddedWord": "#2f6b48",
+    "diffRemovedWord": "#8a3f35",
+    "userMessageBackground": "#22302f",
+    "selectionBg": "#35504d",
+    "rate_limit_fill": "#ffd27a",
+    "rate_limit_empty": "#33403e"
+  }
+}

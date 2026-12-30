@@ -1,0 +1,28 @@
+{
+  "layout:alpha": {
+    "f6": "alpha-rail.images",
+    "f7": "alpha-rail.instagram",
+    "f8": "alpha-rail.discord",
+    "f9": "alpha-rail.duet",
+    "f3": "alpha-rail.files",
+    "f4": "alpha-rail.changes",
+    "f10": "alpha-rail.focus-mode",
+    "f11": "layout.switch:alpha-black",
+    "f5": "alpha-rail.mobaxterm",
+    "f12": "alpha-rail.whatsapp",
+    "f1": "alpha-rail.notes"
+  },
+  "layout:alpha-black": {
+    "f6": "alpha-rail.images",
+    "f7": "alpha-rail.instagram",
+    "f8": "alpha-rail.discord",
+    "f9": "alpha-rail.duet",
+    "f3": "alpha-rail.files",
+    "f4": "alpha-rail.changes",
+    "f10": "alpha-rail.focus-mode",
+    "f11": "layout.switch:alpha",
+    "f5": "alpha-rail.mobaxterm",
+    "f12": "alpha-rail.whatsapp",
+    "f1": "alpha-rail.notes"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "place": "none",
+  "title": "Images",
+  "overlay": { "width": 0.8, "height": 0.85 },
+  "link_handlers": [{ "kind": "file", "pattern": "(?i)\\.(png|jpe?g|webp|gif|bmp|svg)$" }]
+}

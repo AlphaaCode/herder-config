@@ -1,0 +1,6 @@
+{
+  "name": "alpha-inline-images",
+  "version": "0.1.0",
+  "description": "Shows each PNG that Claude creates as a picture in the terminal, right under the step that made it",
+  "author": { "name": "AlphaaCode" }
+}

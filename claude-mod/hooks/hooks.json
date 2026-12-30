@@ -1,0 +1,1 @@
+{ "description": "Pictures in the transcript", "modules": ["./register.js"] }
